@@ -1,6 +1,6 @@
 # safe relationship
 
-### it adds colorful condoms which prevents your animals from their baby.
+### it adds colorful condoms which protect your animals from their baby.
 
 wip
 
