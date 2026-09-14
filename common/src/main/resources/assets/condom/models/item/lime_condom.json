@@ -1,0 +1,7 @@
+{
+  "parent": "condom:item/condom",
+  "textures": {
+    "0": "condom:item/lime_condom",
+    "particle": "condom:item/lime_condom"
+  }
+}
