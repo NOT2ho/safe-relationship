@@ -25,7 +25,7 @@ public class CondomItem extends Item {
 
 
     public CondomItem(Properties properties) {
-        super(properties.stacksTo(1));
+        super(properties);
     }
 
 

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "condom:item/light_blue_compressed_condom"
+  }
+}

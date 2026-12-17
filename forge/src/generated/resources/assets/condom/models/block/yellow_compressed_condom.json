@@ -1,0 +1,7 @@
+{
+  "parent": "condom:block/compressed_condom",
+  "textures": {
+    "0": "condom:block/yellow_compressed_condom",
+    "particle": "condom:block/yellow_compressed_condom"
+  }
+}
