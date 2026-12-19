@@ -1,6 +1,7 @@
 package com.not2ho.saferelationship.util;
 
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 
 import java.util.Arrays;
@@ -20,8 +21,7 @@ public class Colorizer {
         return hash;
     }
 
-    public static List<String> colors = Arrays.asList("red", "white", "light_gray", "gray", "black", "brown", "orange", "yellow", "lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink");
-
+    public static List<String> colors = Arrays.asList("black", "blue", "brown", "cyan", "gray", "green", "light_blue", "light_gray", "lime", "magenta", "orange", "pink", "purple", "red", "yellow", "white");
 
 
 }

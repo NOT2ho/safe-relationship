@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "*": {
+      "item": "minecraft:cactus"
+    },
+    "|": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " | ",
+    " | ",
+    "*|*"
+  ],
+  "result": {
+    "item": "condom:scratcher"
+  },
+  "show_notification": true
+}

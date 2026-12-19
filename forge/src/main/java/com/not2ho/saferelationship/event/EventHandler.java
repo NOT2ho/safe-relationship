@@ -4,6 +4,7 @@ import com.not2ho.saferelationship.Constants;
 import com.not2ho.saferelationship.datagen.ModBlockModelProvider;
 import com.not2ho.saferelationship.datagen.ModBlockStateProvider;
 import com.not2ho.saferelationship.datagen.ModItemModelProvider;
+import com.not2ho.saferelationship.datagen.ModRecipeProvider;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.minecraftforge.api.distmarker.Dist;
@@ -35,6 +36,10 @@ public class EventHandler {
         generator.addProvider(
                 event.includeClient(),
                 new ModItemModelProvider(output, existingFileHelper)
+        );
+        generator.addProvider(
+                event.includeClient(),
+                new ModRecipeProvider(output)
         );
     }
 }

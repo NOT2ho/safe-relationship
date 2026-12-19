@@ -24,12 +24,6 @@ public class ModBlockStateProvider extends BlockStateProvider {
     @Override
     protected void registerStatesAndModels() {
         Colorizer.colors.forEach(c -> {
-
-//                this.itemModels().getBuilder(
-////                    new ResourceLocation(Constants.MOD_ID, c + "_compressed_condom").getPath()
-////                ).parent(models().getExistingFile(modLoc("block/" + c + "_compressed_condom")));
-        System.out.println(c);
-        System.out.println(modLoc("block/compressed_condom"));
             simpleBlock(
                     ModBlocks.COMPRESSED_CONDOM(c),
                     models().withExistingParent(c + "_compressed_condom", modLoc("block/compressed_condom")).texture("0", "block/"+c+"_compressed_condom").texture("particle", "block/"+c+"_compressed_condom")

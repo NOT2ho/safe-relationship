@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "condom:gray_compressed_condom"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "condom:gray_condom"
+  }
+}
