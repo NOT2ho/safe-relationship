@@ -24,4 +24,5 @@ public class Colorizer {
     public static List<String> colors = Arrays.asList("black", "blue", "brown", "cyan", "gray", "green", "light_blue", "light_gray", "lime", "magenta", "orange", "pink", "purple", "red", "yellow", "white");
 
 
+
 }

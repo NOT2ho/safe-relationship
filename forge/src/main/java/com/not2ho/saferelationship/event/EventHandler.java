@@ -2,10 +2,7 @@ package com.not2ho.saferelationship.event;
 
 import com.not2ho.saferelationship.Constants;
 import com.not2ho.saferelationship.blocks.ModBlocks;
-import com.not2ho.saferelationship.datagen.ModBlockModelProvider;
-import com.not2ho.saferelationship.datagen.ModBlockStateProvider;
-import com.not2ho.saferelationship.datagen.ModItemModelProvider;
-import com.not2ho.saferelationship.datagen.ModRecipeProvider;
+import com.not2ho.saferelationship.datagen.*;
 import com.not2ho.saferelationship.items.ModItems;
 import com.not2ho.saferelationship.util.Colorizer;
 import net.minecraft.data.DataGenerator;
@@ -19,9 +16,10 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.RegisterEvent;
 
+import static com.not2ho.saferelationship.Constants.MOD_ID;
 import static com.not2ho.saferelationship.SafeRelationship.*;
 
-@Mod.EventBusSubscriber(modid = Constants.MOD_ID, bus=Mod.EventBusSubscriber.Bus.MOD)
+@Mod.EventBusSubscriber(modid = MOD_ID, bus=Mod.EventBusSubscriber.Bus.MOD)
 public class EventHandler {
 
 
@@ -32,7 +30,7 @@ public class EventHandler {
         ExistingFileHelper existingFileHelper = event.getExistingFileHelper();
         generator.addProvider(
                 event.includeClient(),
-                new ModBlockStateProvider(output, Constants.MOD_ID, existingFileHelper)
+                new ModBlockStateProvider(output, MOD_ID, existingFileHelper)
         );
 //        generator.addProvider(
 //                event.includeClient(),
@@ -45,6 +43,14 @@ public class EventHandler {
         generator.addProvider(
                 event.includeClient(),
                 new ModRecipeProvider(output)
+        );
+        generator.addProvider(
+                event.includeClient(),
+                new ModEnLanguageProvider(output, MOD_ID, "en_us")
+        );
+        generator.addProvider(
+                event.includeClient(),
+                new ModKrLanguageProvider(output, MOD_ID, "ko_kr")
         );
     }
 

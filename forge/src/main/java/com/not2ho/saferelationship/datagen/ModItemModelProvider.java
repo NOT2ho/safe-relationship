@@ -18,7 +18,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         Colorizer.colors.forEach(c -> {
             singleTexture(c + "_condom", mcLoc("item/generated"), "layer0" ,  modLoc("item/" + c + "_condom"));
 //            withExistingParent(c + "_compressed_condom", modLoc("item/" + c + "_compressed_condom"));
-//            withExistingParent(c + "_compressed_condom", modLoc("item/condom")).texture("0", "item/"+c+"_compressed_condom").texture("particle", "item/"+c+"_compressed_condom");
+            withExistingParent(c + "_compressed_condom", modLoc("item/condom")).texture("0", "block/"+c+"_compressed_condom").texture("particle", "block/"+c+"_compressed_condom");
         });
 
     }
