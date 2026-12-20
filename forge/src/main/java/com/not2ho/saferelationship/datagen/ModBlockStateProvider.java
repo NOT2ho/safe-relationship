@@ -24,9 +24,12 @@ public class ModBlockStateProvider extends BlockStateProvider {
     @Override
     protected void registerStatesAndModels() {
         Colorizer.colors.forEach(c -> {
-            simpleBlock(
+            simpleBlockWithItem(
                     ModBlocks.COMPRESSED_CONDOM(c),
-                    models().withExistingParent(c + "_compressed_condom", modLoc("block/compressed_condom")).texture("0", "block/"+c+"_compressed_condom").texture("particle", "block/"+c+"_compressed_condom")
+                    models().withExistingParent(c + "_compressed_condom", modLoc("block/compressed_condom"))
+                            .texture("0", "block/"+c+"_compressed_condom")
+                            .texture("particle", "block/"+c+"_compressed_condom")
+                            .renderType(mcLoc("translucent"))
             );
         });
     }

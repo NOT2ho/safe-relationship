@@ -6,8 +6,12 @@ import com.not2ho.saferelationship.effects.ModEffects;
 import com.not2ho.saferelationship.event.EventHandler;
 import com.not2ho.saferelationship.fluids.ModFluids;
 import com.not2ho.saferelationship.items.ModItems;
+import com.not2ho.saferelationship.util.Colorizer;
+import net.minecraft.client.renderer.ItemBlockRenderTypes;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.effect.MobEffect;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.material.Fluid;
@@ -47,6 +51,10 @@ public class SafeRelationship {
         EFFECTS.register(modbus);
         ITEMS.register(modbus);
 
+
+//        Colorizer.colors.forEach(c -> ItemBlockRenderTypes.setRenderLayer(ModBlocks.COMPRESSED_CONDOM(c), RenderType.translucent()));
+
+
     }
 
 
@@ -66,6 +74,8 @@ public class SafeRelationship {
             ForgeRegistries.ITEMS,
             Constants.MOD_ID
     );
+
+
 
     public Supplier<Block> registerBlock(Supplier<Block> blockSupplier, String name) {
         return BLOCKS.register(name, blockSupplier);

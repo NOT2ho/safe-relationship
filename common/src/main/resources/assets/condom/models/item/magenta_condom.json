@@ -1,7 +1,6 @@
 {
-  "parent": "condom:item/condom",
+  "parent": "minecraft:item/generated",
   "textures": {
-    "0": "condom:item/magenta_condom",
-    "particle": "condom:item/magenta_condom"
+    "layer0": "condom:item/magenta_condom"
   }
 }

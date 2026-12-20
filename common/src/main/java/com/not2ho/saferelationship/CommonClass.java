@@ -30,4 +30,5 @@ public class CommonClass {
             Constants.LOG.info("Hello to saferelationship");
         }
     }
+
 }
