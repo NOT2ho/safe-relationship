@@ -20,7 +20,7 @@ public class CompressedcondomBlock extends Block {
     public String color;
 
     public CompressedcondomBlock(Properties properties, String _color) {
-        super(properties.sound(SoundType.WOOD).destroyTime(40));
+        super(properties.sound(SoundType.WOOD).destroyTime(0.5f));
         color = _color;
     }
 

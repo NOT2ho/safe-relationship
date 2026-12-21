@@ -7,7 +7,11 @@ import com.not2ho.saferelationship.items.ModItems;
 import com.not2ho.saferelationship.util.Colorizer;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
+import net.minecraft.data.loot.LootTableProvider;
+import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSet;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.data.event.GatherDataEvent;
@@ -15,6 +19,9 @@ import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.RegisterEvent;
+
+import java.util.List;
+import java.util.Set;
 
 import static com.not2ho.saferelationship.Constants.MOD_ID;
 import static com.not2ho.saferelationship.SafeRelationship.*;
@@ -51,6 +58,10 @@ public class EventHandler {
         generator.addProvider(
                 event.includeClient(),
                 new ModKrLanguageProvider(output, MOD_ID, "ko_kr")
+        );
+        generator.addProvider(
+                event.includeClient(),
+                new ModLootTableProvider(output, Set.of(), List.of(new LootTableProvider.SubProviderEntry(() -> new ModBlockLootSubProvider(Set.of(), FeatureFlags.DEFAULT_FLAGS), LootContextParamSets.BLOCK)))
         );
     }
 

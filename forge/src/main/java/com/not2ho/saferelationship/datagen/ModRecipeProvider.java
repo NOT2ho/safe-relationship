@@ -54,6 +54,7 @@ public class ModRecipeProvider extends RecipeProvider {
                     .requires(n)
                     .requires(Ingredient.of(Colorizer.colors.stream().map(x -> new ItemStack(ModItems.CONDOM(x), 1))))
                     .unlockedBy("has_latex_bucket", has(ModItems.LATEX_BUCKET()))
+
                     .save(consumer, "condom_to_" + c);
         }
     }

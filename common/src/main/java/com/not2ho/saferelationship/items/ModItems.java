@@ -12,6 +12,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.HashMap;
@@ -23,7 +24,7 @@ import static com.not2ho.saferelationship.blocks.ModBlocks.BLOCK_MAP;
 public class ModItems {
     public static final HashMap<String, Supplier<Item>> ITEM_MAP = new HashMap<>();
     public static final Supplier<Item> condomSupplier = () -> new CondomItem(new Item.Properties());
-    public static final Supplier<Item> latexbucketSupplier = () -> new BucketItem(ModFluids.LATEX(), new Item.Properties());
+    public static final Supplier<Item> latexbucketSupplier = () -> new BucketItem(ModFluids.LATEX(), new Item.Properties().craftRemainder(Items.BUCKET));
     public static final Supplier<Item> scratcherSupplier = () -> new scratcherItem(new Item.Properties());
 
     public static void initialize() {

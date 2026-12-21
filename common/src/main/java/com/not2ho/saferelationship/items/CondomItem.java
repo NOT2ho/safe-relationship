@@ -43,6 +43,7 @@ public class CondomItem extends Item {
             }
             else {
                 makeSafe(animal);
+                stack.shrink(1);
                 return InteractionResult.CONSUME;
             }
 

@@ -1,8 +1,0 @@
-{
-  "parent": "condom:block/compressed_condom",
-  "render_type": "minecraft:translucent",
-  "textures": {
-    "0": "condom:block/gray_compressed_condom",
-    "particle": "condom:block/gray_compressed_condom"
-  }
-}
