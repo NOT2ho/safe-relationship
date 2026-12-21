@@ -3,7 +3,11 @@ package com.not2ho.saferelationship.items;
 import com.not2ho.saferelationship.Constants;
 import com.not2ho.saferelationship.effects.ModEffects;
 import com.not2ho.saferelationship.effects.SafetyMobEffect;
+import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.ComponentContents;
+import net.minecraft.network.chat.Style;
+import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -51,6 +55,10 @@ public class CondomItem extends Item {
         Constants.LOG.info(String.valueOf(b));
     }
 
-
+    @Override
+    public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltipComponents, TooltipFlag isAdvanced) {
+        tooltipComponents.add(Component.translatable("tooltip.condom.condom").withStyle(ChatFormatting.RED).withStyle(ChatFormatting.ITALIC));
+        super.appendHoverText(stack, level, tooltipComponents, isAdvanced);
+    }
 
 }

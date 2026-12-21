@@ -28,6 +28,14 @@ public class ModKrLanguageProvider extends LanguageProvider {
         this.addItem(() -> ModItems.LATEX_BUCKET(), "라텍스 양동이");
         this.addItem(() ->  ModItems.SCRATCHER(),  "긁개");
         this.add("fluid_type.condom.latex", "라텍스");
+        this.add("tooltip.condom.condom",
+                """
+                아기를 원하지 않는 짐승에게 사용하세요.
+                재활용 불가.""");
+        this.add("tooltip.condom.scratcher", """
+                  주로 사용하는 손에 이 아이템을 들고, 다른 손에는 빈 양동이를 든 상태로 아무 원목이나 우클릭하세요.
+                  그러면 뭔가 좋은 게 나올 겁니다..""");
+
 
     }
     public static List<String> colors = Arrays.asList("검은색", "파란색", "갈색", "청록색", "회색", "초록색", "하늘색", "회백색", "연두색", "자홍색", "주황색", "분홍색", "보라색", "빨간색", "노란색", "하얀색");
