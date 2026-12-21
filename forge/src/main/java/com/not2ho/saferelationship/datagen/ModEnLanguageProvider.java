@@ -24,11 +24,7 @@ public class ModEnLanguageProvider extends LanguageProvider {
                 this.addItem(() ->  ModItems.SCRATCHER(),  "Scratcher");
                 this.addEffect(() -> ModEffects.SAFETY(), "Safety");
                 this.add("fluid_type.condom.latex", "latex");
-                this.add("tooltip.condom.condom", """
-                Use this to animal who does not want babies.
-                Non-recyclable.""");
-                this.add("tooltip.condom.scratcher", """
-                    Hold this item in your main hand and empty bucket in your offhand.
-                    Right click any log then you will get something good..""");
+                this.add("tooltip.condom.condom", "Non-recyclable.");
+                this.add("tooltip.condom.scratcher", "Use to any log with bucket on offhand");
     }
 }

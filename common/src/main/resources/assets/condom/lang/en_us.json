@@ -35,6 +35,6 @@
   "item.condom.scratcher": "Scratcher",
   "item.condom.white_condom": "White Condom",
   "item.condom.yellow_condom": "Yellow Condom",
-  "tooltip.condom.condom": "Use this to animal who does not want babies.\nNon-recyclable.",
-  "tooltip.condom.scratcher": "Hold this item in your main hand and empty bucket in your offhand.\nRight click any log then you will get something good.."
+  "tooltip.condom.condom": "Non-recyclable.",
+  "tooltip.condom.scratcher": "Use to any log with bucket on offhand"
 }

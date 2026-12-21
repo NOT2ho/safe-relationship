@@ -34,6 +34,6 @@
   "item.condom.scratcher": "긁개",
   "item.condom.white_condom": "하얀색 콘돔",
   "item.condom.yellow_condom": "노란색 콘돔",
-  "tooltip.condom.condom": "아기를 원하지 않는 짐승에게 사용하세요.\n재활용 불가.",
-  "tooltip.condom.scratcher": "주로 사용하는 손에 이 아이템을 들고, 다른 손에는 빈 양동이를 든 상태로 아무 원목이나 우클릭하세요.\n그러면 뭔가 좋은 게 나올 겁니다.."
+  "tooltip.condom.condom": "재활용 불가.",
+  "tooltip.condom.scratcher": "왼손에 양동이를 들고 나무를 우클릭하세요"
 }
